@@ -85,5 +85,18 @@ flutter test
 flutter build apk --release   # output: build/app/outputs/flutter-apk/app-release.apk
 ```
 
-## Notes
-The login is a front-end demo only: it validates the form and unlocks the app, it does not authenticate with a server.
+
+## App Screenshots
+
+### Login Screen
+![Login](screenshots/login.png)
+
+### Home Screen
+![Home](screenshots/home.png)
+
+### Details Screen
+![Details](screenshots/details.png)
+
+### Favorites Screen
+![Favorites](screenshots/favorites.png)
+
