@@ -24,7 +24,7 @@ jobs:
       # The android/ and ios/ folders are not in the repo: generate them.
       - name: Generate platform folders
         run: |
-          flutter create . --org com.example --project-name movies_app --platforms=android
+          flutter create . --org com.example --project-name movies_app --platforms=android,ios
           rm -f test/widget_test.dart
           if ! grep -q "android.permission.INTERNET" android/app/src/main/AndroidManifest.xml; then
             sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET"/>\n    <application|' android/app/src/main/AndroidManifest.xml
