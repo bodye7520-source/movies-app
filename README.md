@@ -86,20 +86,19 @@ flutter build apk --release   # output: build/app/outputs/flutter-apk/app-releas
 ```
 
 
+
 ## App Screenshots
 
 ### Login Screen
-creenshot_20261220_192620.jpg
-
+![Login](Screenshot_20261220_192620.jpg)
 
 ### Home Screen
-screenshots/home.png ← Screenshot_20261220_192645.jpg
-
+![Home](Screenshot_20261220_192645.jpg)
 
 ### Details Screen
-screenshots/details.png ← Screenshot_20261220_192649.jpg
+![Details](Screenshot_20261220_192649.jpg)
 
 ### Favorites Screen
-screenshots/favorites.png ← Screenshot_20261220_192656.jpg
+![Favorites](Screenshot_20261220_192656.jpg)
 
 
